@@ -1,0 +1,8 @@
+# Elite Ecology website on Netlify: no build step, long cache for static assets.
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=7776000"
